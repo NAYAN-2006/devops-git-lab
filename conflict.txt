@@ -1,1 +1,4 @@
-hello main
+<<<<<<< HEAD
+hello main and
+====== feature
+>>>>>>> feature
